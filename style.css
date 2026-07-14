@@ -1,0 +1,97 @@
+/* 1. Style cho thẻ body: chỉnh font chữ và kích thước chữ tổng thể */
+body {
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Style cho thẻ header: đổi màu nền */
+header {
+    background-color: rgb(196, 92, 109) ; 
+    padding: 20px;
+}
+
+/* 3. Style cho thẻ nav: đổi màu nền */
+nav {
+    background-color: #dd8b96; /* Màu xanh dương sáng hơn một chút */
+    padding: 10px;
+}
+
+/* 4. Style cho thẻ main: đổi màu nền và kích thước chữ */
+main {
+    background-color: #f7fafc; /* Màu nền xám trắng rất nhạt */
+    font-size: 1.1rem;
+    padding: 20px;
+}
+
+/* 5. Style cho thẻ footer: đổi màu nền */
+footer {
+    background-color: #e7798b; /* Màu xám tối */
+    padding: 15px;
+}
+
+/* 6. Style cho thẻ li: chuyển sang hiển thị ngang và giới hạn độ rộng */
+li {
+    display: inline-block;
+    width: 120px;
+}
+
+/* 7. Style cho thẻ h1: căn giữa, đổi font chữ và màu chữ */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #ffffff; /* Màu chữ trắng để nổi bật trên nền header đậm */
+}
+
+/* 8. Style cho thẻ p: tăng khoảng cách giữa các dòng (line-height) cho dễ đọc */
+p {
+    line-height: 1.6;
+    color: #2d3748;
+}
+/* Style cho link ẩn hiện khi bấm Tab */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* Chuyển nav thành inline-block và rộng 80% */
+nav {
+  display: inline-block;
+  width: 90%;
+}
+
+/* Chỉ chỉnh ảnh nằm trong nav rộng 10% */
+nav img {
+  width: 20%;
+}
+
+/* Chỉnh class grid thành lưới 2 cột, rộng 40% mỗi cột và căn chỉnh */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-around; 
+  align-items: center;           
+  row-gap: 20px;                 
+}
+
+/* Chỉ chỉnh ảnh trong class grid rộng 100% */
+.grid img {
+  width: 100%;
+}
+
+/* Bật flex cho class flex và căn chỉnh */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around; 
+}
